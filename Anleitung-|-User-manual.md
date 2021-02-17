@@ -33,7 +33,7 @@ Falls dies nicht der Fall ist, senden Sie bitte einen Fehlerbericht (siehe Absch
 
 ## Start über JAR-Datei
 
-Auf die Datei _„digsite-visualization-0.2.0.jar“_ einen Doppelklick ausführen und warten.
+Auf die Datei _„digsite-visualization-0.3.1.jar“_ einen Doppelklick ausführen und warten.
 
 Anschließend müsste sich im Standardbrowser (je nach System Chrome, Firefox, Internet Explorer, ...) eine neue Seite öffnen mit der Adresse `localhost:2020` und der Überschrift „**3D-Visualisierung paläolithischer Grabungsdaten**“. Wenn dies der Fall ist, wurde das Programm ordnungsgemäß gestartet und erwartet  Nutzereingaben.
 
@@ -72,7 +72,7 @@ Auf der linken Seite lassen sich die Horizonte und Funde **filtern**.
 
 Im unteren Bereich der Anwendung finden sich verschiedene **Anzeigemodi**. Die Button-Beschriftungen beschreiben immer den aktuellen Zustand und wechseln bei einem Klick. Es kann ein **Koordinatensystem** ein- und ausgeblendet werden.
 
-Der **Infomodus **zeigt über jedem Einzelfund einen roten Kreis an. Wird dieser angeklickt, so öffnet sich auf der rechten Seite ein Fenster mit Detailinformationen zu diesem Fund. Die Infobox des ausgewählten Funds kann auch beim Beenden des Infomodus geöffnet bleiben.
+Der **Infomodus** zeigt über jedem Einzelfund einen roten Kreis an. Wird dieser angeklickt, so öffnet sich auf der rechten Seite ein Fenster mit Detailinformationen zu diesem Fund. Die Infobox des ausgewählten Funds kann auch beim Beenden des Infomodus geöffnet bleiben.
 
 Über den Button **„Profil hinzufügen“** können Koordinaten für beliebige Flächen eingegeben und die Flächen im Anschluss angezeigt werden. Diese Funktion ist dazu gedacht, Profile anzulegen, die zwei Flächen verbinden. Sobald die Visualisierung aktualisiert wird, verschwinden die manuell eingegebenen Profile.
 
