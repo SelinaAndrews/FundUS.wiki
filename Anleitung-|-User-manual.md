@@ -88,7 +88,7 @@ Um die Anwendung zu **beenden** gibt es einen Button in der rechten oberen Ecke.
 
 ***
 
-# Prerequisites
+# [EN] Prerequisites
 
 The system needs to have **Java** installed and associated with JAR files (https://java.com). If it is unclear if Java is installed the program should be started using the console (see below). Should Java not be installed this shows an error message.
 
