@@ -114,7 +114,7 @@ In the console window that opens enter the command `java -jar "digsite-visualiza
 
 A block of text appears which signals the start of the server. It is possible that you need to **allow network access for Java**.
 
-Once the server has started, your standard web browser (e.g. Chrome, Firefox, Internet Explorer, …) should open a new page with the address localhost:2020 and the title “**3D Visualization of Palaeolithic Excavation Data”**. This signals that the program has been started properly and is waiting for user input.
+Once the server has started, your standard web browser (e.g. Chrome, Firefox, Internet Explorer, …) should open a new page with the address localhost:2020 and the title “**3D Visualization of Paleolithic Excavation Data”**. This signals that the program has been started properly and is waiting for user input.
 
 Should this not be the case, please report an error (see section “Error Logs”).
 
@@ -122,7 +122,7 @@ Should this not be the case, please report an error (see section “Error Logs�
 
 Double click on the file „_digsite-visualization-0.3.1.jar_“ and wait.
 
-Once the server has started in the background, your standard web browser (e.g. Chrome, Firefox, Internet Explorer, …) should open a new page with the address localhost:2020 and the title “**3D Visualization of Palaeolithic Excavation Data**”. This signals that the program has been started properly and is waiting for user input.
+Once the server has started in the background, your standard web browser (e.g. Chrome, Firefox, Internet Explorer, …) should open a new page with the address localhost:2020 and the title “**3D Visualization of Paleolithic Excavation Data**”. This signals that the program has been started properly and is waiting for user input.
 
 Should this not be the case, please try starting the program via the console as described above.
 
@@ -155,15 +155,15 @@ Possible **error messages** are displayed in red at the top of the screen:
 
 In the middle of the screen the **visualized data** is displayed. By clicking and holding the right mouse button the view can be rotated. Using the mouse wheel, you can zoom in and out. On the bottom left there is an arrow that always points north.
 
-On the left there are the **filters** for geological horizons and findings.
+On the left there are the **filters** for geological layers and findings.
 
 In the lower part of the screen there are buttons for different **view modes**. The button label always identifies the current state and changed when clicked. You can also toggle a **coordinate system**.
 
 The **info mode** displays a red circle on each finding. When clicked it opens an information box on the right with details about this finding. The box stays open until closed even when leaving the info mode.
 
-The button “**Add Profile**” allows you to specify coordinates for arbitrary surfaces which are then rendered. This can be used to add profiles to the visualization that connect two geological horizons. When the visualization is reloaded, the manually added profiles are lost.
+The button “**Add Profile**” allows you to specify coordinates for arbitrary surfaces which are then rendered. This can be used to add profiles to the visualization that connect two geological layers. When the visualization is reloaded, the manually added profiles are lost.
 
-Using the input boxes at the bottom you can specify **limits for each axis**. Only findings and geological horizon measurements within these limits will be displayed once the visualization has been reloaded. If you leave these blank, the whole data set from the table will be displayed.
+Using the input boxes at the bottom you can specify **limits for each axis**. Only findings and geological layer measurements within these limits will be displayed once the visualization has been reloaded. If you leave these blank, the whole data set from the table will be displayed.
 
 To the lower right you can change the **camera settings**. This includes changing between **perspective** and **orthographic** mode.
 
